@@ -1,0 +1,6 @@
+# Example curl commands to fetch configuration from the server
+# Get config for application 'demo', profile 'default'
+curl http://localhost:8888/demo/default
+
+# Get raw 'application' properties for 'default' label (branch) 'master'
+curl http://localhost:8888/application/default/master
